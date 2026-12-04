@@ -1,0 +1,19 @@
+[package]
+name = "kairox_mania"
+version = "1.6.0"
+edition = "2024"
+default-run = "kairox_mania"
+
+[dependencies]
+base64 = "0.22.1"
+getrandom = "0.4.3"
+sha1 = "0.10.7"
+rustls = { version = "0.23", default-features = false, features = ["std", "ring", "tls12"] }
+webpki-roots = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+lto = "thin"
+panic = "abort"
+strip = true

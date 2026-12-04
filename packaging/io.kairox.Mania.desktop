@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=KAIROX MANIA
+Comment=Fast 2D platform game
+Comment[pl]=Szybka platformówka 2D
+Exec=kairox-mania
+Icon=io.kairox.Mania
+Type=Application
+Terminal=false
+Categories=Game;ArcadeGame;
+StartupNotify=false

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.kairox.Mania</id>
+  <name>KAIROX MANIA</name>
+  <summary>Fast 2D platform game with a 100-act campaign</summary>
+  <summary xml:lang="pl">Szybka platformówka 2D z kampanią na 100 aktów</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-Proprietary</project_license>
+  <description>
+    <p>Race across 25 zones, master nine powers, and recover the Chaos Shards. Play offline with a keyboard or game controller.</p>
+  </description>
+  <launchable type="desktop-id">io.kairox.Mania.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+</component>

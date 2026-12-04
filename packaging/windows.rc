@@ -1,0 +1,29 @@
+1 ICON "../assets/kairox.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,6,0,0
+PRODUCTVERSION 1,6,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041504b0"
+    BEGIN
+      VALUE "CompanyName", "Kairox Mania"
+      VALUE "FileDescription", "KAIROX MANIA"
+      VALUE "FileVersion", "1.6.0"
+      VALUE "InternalName", "KAIROX_MANIA"
+      VALUE "OriginalFilename", "KAIROX_MANIA.exe"
+      VALUE "ProductName", "KAIROX MANIA"
+      VALUE "ProductVersion", "1.6.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0415, 1200
+  END
+END
